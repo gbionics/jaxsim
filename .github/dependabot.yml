@@ -5,7 +5,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: monthly
+      interval: yearly
     # Disable rebasing automatically existing pull requests.
     rebase-strategy: "disabled"
     # Group updates to a single PR.
